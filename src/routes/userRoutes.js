@@ -12,5 +12,13 @@ router.get("/", (req, res) => {
 // TODO: Add a new route
 // Route: GET /api/users/:id
 // Return the user based on ID
+router.get("/:id", (req, res) => {
+  const userId = req.params.id;
+  
+  res.json({
+    message: `User with ID ${userId}`,
+    id: userId,
+  });
+});
 
 module.exports = router;
